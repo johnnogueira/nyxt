@@ -267,16 +267,16 @@
   :class :nasdf-system
   :depends-on (nyxt cl-webkit2)
   :pathname #p"NYXT:source;"
-  :components ((:file "renderer/gtk")
-               ;; TODO: Port to other renderers.
-               (:file "mode/blocker")
+  :components ((:file "mode/blocker")
                (:file "mode/certificate-exception")
                (:file "mode/force-https")
                (:file "mode/user-script")
                (:file "mode/no-image")
                (:file "mode/no-script")
                (:file "mode/no-webgl")
-               (:file "mode/proxy")))
+               (:file "mode/proxy")
+               ;; TODO: Port to other renderers.
+               (:file "renderer/gtk")))
 
 (defsystem "nyxt/gi-gtk"
   :defsystem-depends-on ("nasdf")
